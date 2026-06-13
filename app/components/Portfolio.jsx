@@ -38,6 +38,15 @@ const Portfolio = () => {
       category: "Full Stack"
     },
     {
+      title: "Cluster Analysis",
+      description: "An interactive machine learning application that performs K-Means clustering, visualizes customer segments, identifies optimal clusters using the Elbow Method, and provides real-time data analysis.",
+      image: "https://i.ibb.co.com/xtFQ9c3n/Cluster-Analysis-Streamlit.png",
+      technologies: ["Python", "Streamlit", "Pandas", "Scikit-learn", "Matplotlib", "NumPy"],
+      liveUrl: "https://cluster-analysis0.streamlit.app/",
+      sourceCode: "https://github.com/TousifNuhan/Cluster-Analysis",
+      category: "Machine Learning"
+    },
+    {
       title: "Online Group Study Management System",
       description: "A collaborative online group study platform where users can create assignments, submit solutions, review peers' work, and track academic progress.",
       image: "https://i.ibb.co.com/VcP5zshs/Banner.png",
@@ -45,6 +54,15 @@ const Portfolio = () => {
       liveUrl: "https://assignment11-9d1be.web.app/",
       sourceCode: "https://github.com/TousifNuhan/Assignment11",
       category: "Full Stack"
+    },
+    {
+      title: "Fake vs Real News Classifier",
+      description: "An AI-powered news classification system that uses NLP and Machine Learning to identify whether a news article is fake or real with confidence scoring.",
+      image: "https://i.ibb.co.com/MxDhSKmz/Streamlit.png",
+      technologies: ["Python", "Streamlit", "Scikit-learn", "NLTK", "Pandas"],
+      liveUrl: "https://fake-vs-real-text-prediction.streamlit.app/",
+      sourceCode: "https://github.com/TousifNuhan/Fake_News_Detection_Naive_Bayes",
+      category: "Machine Learning"
     },
     {
       title: "Tourism Spot Management System",
@@ -55,24 +73,6 @@ const Portfolio = () => {
       sourceCode: "https://github.com/TousifNuhan/Assignment10_Client",
       category: "Full Stack"
     },
-    {
-      title: "Cluster Analysis",
-      description: "An interactive machine learning application that performs K-Means clustering, visualizes customer segments, identifies optimal clusters using the Elbow Method, and provides real-time data analysis.",
-      image: "https://i.ibb.co.com/xtFQ9c3n/Cluster-Analysis-Streamlit.png",
-      technologies: ["Python", "Streamlit", "Pandas", "Scikit-learn", "Matplotlib", "NumPy"],
-      liveUrl: "https://cluster-analysis0.streamlit.app/",
-      sourceCode: "https://github.com/TousifNuhan/Cluster-Analysis",
-      category: "Machine Learning"
-    },
-    {
-      title: "Fake vs Real News Classifier",
-      description: "An AI-powered news classification system that uses NLP and Machine Learning to identify whether a news article is fake or real with confidence scoring.",
-      image: "https://i.ibb.co.com/MxDhSKmz/Streamlit.png",
-      technologies: ["Python", "Streamlit", "Scikit-learn", "NLTK", "Pandas"],
-      liveUrl: "https://fake-vs-real-text-prediction.streamlit.app/",
-      sourceCode: "https://github.com/TousifNuhan/Fake_News_Detection_Naive_Bayes",
-      category: "Machine Learning"
-    }
   ]
 
   useGSAP(() => {
