@@ -18,7 +18,7 @@ const SidebarProfile = () => {
         <Image
           alt={`Gazi Mubtasim Tousif Nuhan`}
           fill={true}
-          src={'https://i.ibb.co.com/v4Nmp17w/Gemini-Generated-Image-nccnnpnccnnpnccn2.png'}
+          src={'https://i.ibb.co.com/yBRDYpd4/Gemini-Generated-Image-nw3x9gnw3x9gnw3x2.png'}
           className="rounded-3xl"
           priority={true}
           style={{objectFit : 'cover'}}
@@ -29,7 +29,7 @@ const SidebarProfile = () => {
           alt={`Musfique-Patwary`}
           width={300}
           height={200}
-          src={'https://i.postimg.cc/fTRNFCvW/IMG-9464-removebg-removebg3.png'}
+          src={'https://i.ibb.co.com/yBRDYpd4/Gemini-Generated-Image-nw3x9gnw3x9gnw3x2.png'}
           className="rounded-3xl lg:hidden 2xl:block"
           priority={true}
           // style={{objectFit : 'cover'}}
