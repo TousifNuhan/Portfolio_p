@@ -18,7 +18,7 @@ const SidebarProfile = () => {
         <Image
           alt={`Gazi Mubtasim Tousif Nuhan`}
           fill={true}
-          src={'https://i.postimg.cc/fTRNFCvW/IMG-9464-removebg-removebg3.png'}
+          src={'https://i.ibb.co.com/v4Nmp17w/Gemini-Generated-Image-nccnnpnccnnpnccn2.png'}
           className="rounded-3xl"
           priority={true}
           style={{objectFit : 'cover'}}
