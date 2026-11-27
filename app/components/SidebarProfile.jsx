@@ -26,7 +26,7 @@ const SidebarProfile = () => {
       </div>
       <div>
       <Image
-          alt={`Musfique-Patwary`}
+          alt={`Gazi Mubtasim Tousif Nuhan`}
           width={300}
           height={200}
           src={'https://i.ibb.co.com/yBRDYpd4/Gemini-Generated-Image-nw3x9gnw3x9gnw3x2.png'}
