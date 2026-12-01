@@ -8,12 +8,17 @@ import useReveal from './useReveal'
 
 const experience = [
   {
-    period: "June 2026 - September 2026",
-    title: "Web Development Intern",
-    org: "Al Hadi Enterprise",
-    description: "Built a learning management system with student, teacher and admin dashboards, JWT authentication and online payments using the MERN stack and worked closely with company staff and my supervisor to gather requirements and refine the system based on regular feedback."
+    period: "2024 - Present",
+    title: "Frontend Developer Intern",
+    org: "Squad Innovators",
+    description: "Built and maintained web applications using React and Next.js, implementing responsive designs, functionality and RESTful APIs."
   },
-  
+  {
+    period: "2022 - 2023",
+    title: "WordPress Designer",
+    org: "Freelance",
+    description: "Designed responsive and interactive websites using WordPress."
+  },
 ]
 
 const education = [
@@ -24,13 +29,13 @@ const education = [
     description: "Focused on software development, data structures, algorithms, artificial intelligence, machine learning and database systems, with hands-on experience building full-stack and AI-powered applications."
   },
   {
-    period: "2025 - 2026",
-    title: "Machine Learning",
-    org: "Self-taught and online resources",
-    description: "Learned machine learning through online courses and hands-on projects. Worked with Python to prepare and analyze datasets, train and evaluate machine learning models, and explore supervised learning and deep learning techniques using Scikit-learn, PyTorch, and TensorFlow. Also gained experience with model interpretation and explainable AI tools such as SHAP and LIME."
+    period: "2023 - 2024",
+    title: "Frontend Focused Full-Stack Development",
+    org: "Programming Hero",
+    description: "Comprehensive training in full-stack development using MERN stack technologies."
   },
   {
-    period: "2023 - 2024",
+    period: "2023 - Present",
     title: "Frontend Development",
     org: "Self-taught and online resources",
     description: "Mastering modern web development technologies and best practices through hands-on projects and continuous learning."
@@ -55,6 +60,37 @@ const tools = [
   { name: "Git", icon: "https://i.ibb.co.com/9HvfZfx2/Git.png" },
   // fixed: this URL was two links stuck together
   { name: "GitHub", icon: "https://i.ibb.co.com/ZzTWvhQK/github-1.png" },
+]
+
+const certifications = [
+  {
+    date: 'Jul 2026',
+    title: 'Web Application Development with Python, Level 4',
+    issuer: 'National Skills Development Authority (NSDA), Bangladesh',
+    duration: '360 hours',
+    description: 'National Skills Certificate under the BNQF. Built Django applications with models, forms and user interfaces, and developed APIs with Django REST Framework.',
+  },
+  {
+    date: 'Jul 2026',
+    title: 'Web Design and Development for Freelancing, Level 3',
+    issuer: 'National Skills Development Authority (NSDA), Bangladesh',
+    duration: '360 hours',
+    description: 'National Skills Certificate under the BNQF. Front-end development with HTML, CSS and JavaScript, plus image editing for web design.',
+  },
+  {
+    date: 'Sep 2021',
+    title: 'Graphic Design',
+    issuer: 'BRAC Institute of Skills Development (BRAC ISD)',
+    duration: '2 months',
+    description: 'Training in Adobe Photoshop and Adobe Illustrator.',
+  },
+  {
+    date: 'Dec 2019',
+    title: 'Basic Course in Computer Office Application',
+    issuer: 'Bangladesh Technical Education Board (National Skill Standard)',
+    duration: '360 hours',
+    description: 'Completed at East West Technical Institute, Dhaka. Microsoft Word, Excel and PowerPoint, with an A+ in the final exam.',
+  },
 ]
 
 function Timeline({ title, items }) {
@@ -99,6 +135,29 @@ const Resume = () => {
         <div className="mx-auto max-w-4xl space-y-20">
           <Timeline title="Experience" items={experience} />
           <Timeline title="Education" items={education} />
+
+          <section>
+            <h3 data-reveal className="font-display mb-8 text-2xl font-semibold text-white md:text-3xl">
+              Certifications
+            </h3>
+            <ul className="grid gap-4 md:grid-cols-2">
+              {certifications.map((c) => (
+                <li
+                  key={c.title}
+                  data-reveal
+                  className="flex flex-col rounded-xl border border-white/10 bg-[#161616] p-5 transition-colors duration-300 hover:border-pink-300/30"
+                >
+                  <div className="flex items-center justify-between text-xs text-gray-500">
+                    <span>{c.date}</span>
+                    <span className="rounded-full border border-white/10 px-2.5 py-1 text-gray-300">{c.duration}</span>
+                  </div>
+                  <h4 className="mt-3 text-lg font-semibold leading-snug text-white">{c.title}</h4>
+                  <p className="mt-1 text-sm text-[#E1BAC5]">{c.issuer}</p>
+                  <p className="mt-3 text-sm leading-relaxed text-gray-400">{c.description}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
 
           <section>
             <h3 data-reveal className="font-display mb-8 text-2xl font-semibold text-white md:text-3xl">
